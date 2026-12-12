@@ -68,44 +68,7 @@ a:focus-visible {
 .contact-link span {
   margin-left: 20px;
 }
-.hero {
-  position: relative;
-  min-height: 720px;
-  height: calc(100svh - 86px);
-  max-height: 1040px;
-  display: flex;
-  align-items: flex-end;
-  padding: 0 0 42px;
-  isolation: isolate;
-}
-.hero-identity {
-  position: absolute;
-  inset: 25px 0 130px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: clamp(90px, 14.6vw, 220px);
-  line-height: 0.85;
-  letter-spacing: -0.085em;
-  font-weight: 600;
-  color: #858b80;
-  z-index: -1;
-  user-select: none;
-}
-.hero-identity span:last-child {
-  padding-right: 0.08em;
-}
-.hero-copy {
-  display: grid;
-  grid-template-columns: 1.25fr 1fr;
-  align-items: end;
-  gap: 100px;
-  width: 100%;
-}
-.hero-heading {
-  max-width: 620px;
-}
+
 .eyebrow {
   display: flex;
   align-items: center;
@@ -123,13 +86,7 @@ a:focus-visible {
   border-radius: 50%;
   background: #4c7b3c;
 }
-.hero .eyebrow {
-  background: white;
-  border: 1px solid #ededed;
-  border-radius: 30px;
-  padding: 5px 10px;
-  width: fit-content;
-}
+
 h1 {
   font: 500 43px/1.12 var(--sans);
   letter-spacing: -1.9px;
@@ -139,15 +96,7 @@ h1 em {
   font-style: normal;
   color: var(--muted);
 }
-.hero-summary {
-  max-width: 390px;
-  justify-self: end;
-}
-.hero-description {
-  font-size: 16px;
-  line-height: 1.65;
-  margin: 0 0 24px;
-}
+
 .primary-link {
   display: inline-flex;
   align-items: center;
@@ -263,35 +212,14 @@ main:focus {
   .contact-link {
     margin-left: auto;
   }
-  .hero-copy {
-    gap: 160px;
-  }
-  .hero-summary {
-    max-width: 400px;
-  }
 }
 @media (max-width: 1000px) {
   .site-shell {
     padding: 0 30px;
   }
-  .hero {
-    min-height: 650px;
-  }
-  .hero-copy {
-    gap: 50px;
-  }
+
   h1 {
     font-size: 37px;
-  }
-  .hero-summary {
-    max-width: 330px;
-  }
-  .hero-description {
-    font-size: 15px;
-  }
-  .hero-identity {
-    font-size: 17vw;
-    inset: 20px 0 220px;
   }
 }
 @media (max-width: 700px) {
@@ -305,38 +233,11 @@ main:focus {
     font-size: 17px;
   }
 
-  .hero {
-    height: auto;
-    min-height: 0;
-    padding: 300px 0 38px;
-  }
-  .hero-identity {
-    inset: 25px 0 auto;
-    font-size: 24vw;
-    line-height: 0.87;
-  }
-  .hero-copy {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-  .hero-heading {
-    max-width: 450px;
-  }
   h1 {
     font-size: 38px;
     letter-spacing: -1.6px;
   }
-  .hero-summary {
-    justify-self: start;
-    max-width: 450px;
-  }
-  .hero-description {
-    font-size: 15px;
-    max-width: 380px;
-  }
-  .hero .eyebrow {
-    font-size: 11px;
-  }
+
   .experience {
     padding: 28px 0;
   }
@@ -367,9 +268,6 @@ main:focus {
     font-size: 16px;
   }
 
-  .hero {
-    padding-top: 270px;
-  }
   h1 {
     font-size: 34px;
   }
@@ -968,67 +866,12 @@ main:focus {
   margin-left: 0;
 }
 /* The current role floats over the portrait area, separate from the headline. */
-.hero-portrait {
-  position: absolute;
-  inset: 25px 0 285px;
-  z-index: 0;
-  pointer-events: none;
-}
-.hero-portrait .hero-identity {
-  position: static;
-  z-index: 0;
-  width: 100%;
-  height: 100%;
-}
-.hero-copy {
-  position: relative;
-  z-index: 1;
-}
-.hero-portrait .current-position {
-  position: absolute;
-  bottom: 12px;
-  left: 50%;
-  transform: translateX(-50%);
-  margin: 0;
-  display: inline-flex;
-  flex-wrap: nowrap;
-  align-items: center;
-  gap: 9px;
-  white-space: nowrap;
-  padding: 11px 17px;
-  border: 1px solid #dedfd7;
-  border-radius: 14px;
-  background: rgba(255, 255, 255, 0.93);
-  backdrop-filter: blur(12px);
-  box-shadow: 0 5px 22px #1727110b;
-  color: var(--ink);
-  font-size: 14px;
-  line-height: 1.6;
-}
-.hero-portrait .current-position .status-dot {
-  margin: 0;
-}
+
 @media (max-width: 1000px) and (min-width: 701px) {
-  .hero-portrait {
-    bottom: 320px;
-  }
 }
 @media (max-width: 700px) {
-  .hero-portrait {
-    inset: 25px 0 auto;
-    height: 245px;
-  }
-  .hero-portrait .current-position {
-    bottom: 0;
-    padding: 9px 14px;
-    font-size: 12px;
-    border-radius: 12px;
-  }
 }
 @media (max-width: 400px) {
-  .hero-portrait {
-    height: 220px;
-  }
 }
 /* Compact reading and project lists retain the original palette and small icons. */
 #explore-title,
@@ -1231,4 +1074,206 @@ main:focus {
   .writing-section {
     margin-top: 32px;
   }
+}
+
+.current-position .role-description {
+  color: var(--muted);
+}
+.current-company {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: auto;
+  min-height: 36px;
+}
+.current-company img {
+  display: block;
+  flex-shrink: 0;
+}
+.current-company strong {
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+}
+.current-company:hover {
+  color: var(--ink);
+  opacity: 0.72;
+}
+@media (max-width: 700px) {
+  .current-company strong {
+    font-size: 21px;
+  }
+  .current-company img {
+    width: 27px;
+    height: 27px;
+  }
+}
+
+/* Local portrait study: text on the left, a straightforward portrait on the right. */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 85px;
+  max-width: 1120px;
+  margin: auto;
+  padding: 58px 0 64px;
+}
+.hero-copy {
+  min-width: 0;
+}
+.hero .current-position {
+  position: static;
+  transform: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 12px;
+  align-items: center;
+  margin: 0 0 27px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: none;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.hero h1 {
+  font-size: clamp(38px, 4.1vw, 56px);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -2.2px;
+  margin: 0 0 28px;
+}
+.hero-description {
+  font-size: 16px;
+  line-height: 1.85;
+  color: var(--muted);
+  max-width: 510px;
+  margin: 0;
+}
+.hero-portrait {
+  position: static;
+  width: 100%;
+  max-width: 400px;
+  justify-self: end;
+}
+.hero-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+@media (max-width: 1000px) {
+  .hero {
+    gap: 44px;
+    padding-top: 40px;
+    padding-bottom: 48px;
+  }
+  .hero .current-position {
+    font-size: 12px;
+    gap: 9px;
+  }
+  .hero h1 {
+    font-size: 40px;
+    letter-spacing: -1.6px;
+  }
+  .hero-description {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+}
+@media (max-width: 700px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 30px 0 38px;
+  }
+  .hero .current-position {
+    margin-bottom: 22px;
+  }
+  .hero h1 {
+    font-size: 38px;
+    letter-spacing: -1.5px;
+    margin-bottom: 22px;
+    max-width: 500px;
+  }
+  .hero-description {
+    max-width: 480px;
+  }
+  .hero-portrait {
+    max-width: 320px;
+    justify-self: center;
+  }
+}
+@media (max-width: 400px) {
+  .hero h1 {
+    font-size: 35px;
+  }
+  .hero-portrait {
+    max-width: 290px;
+  }
+}
+/* Name, current role, and working philosophy form a clear introduction. */
+.hero h1 {
+  margin-bottom: 12px;
+}
+.hero .current-position {
+  display: block;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 26px;
+}
+.hero .current-company {
+  display: inline-flex;
+  vertical-align: middle;
+  margin-left: 7px;
+  min-height: 30px;
+  gap: 6px;
+}
+.hero .current-company img {
+  width: 25px;
+  height: 25px;
+}
+.hero .current-company strong {
+  font-size: 20px;
+}
+.hero-tagline {
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.9px;
+  margin: 0 0 24px;
+}
+@media (max-width: 1000px) {
+  .hero .current-position {
+    font-size: 13px;
+  }
+  .hero-tagline {
+    font-size: 27px;
+  }
+}
+@media (max-width: 700px) {
+  .hero .current-position {
+    margin-bottom: 24px;
+  }
+  .hero-tagline {
+    font-size: 27px;
+  }
+}
+.hero-tagline .tagline-company {
+  display: inline;
+  color: inherit;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+.tagline-company img {
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  vertical-align: -0.06em;
+  margin-right: 0.23em;
+}
+.tagline-company:hover {
+  opacity: 0.72;
 }

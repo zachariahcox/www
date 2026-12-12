@@ -104,13 +104,13 @@ The evergreen rows under `.notes-grid` link to Markdown in
 Edit that repository to update the documents. Edit `index.html` only to change
 the featured selection, display titles, or summaries.
 
-## Portrait direction
+## Local design review
 
-The homepage composition is inspired by https://luzia.framer.website/.
-The central name treatment remains until a personal portrait is supplied. The current NVIDIA role appears as an overlay badge inside `.hero-portrait`.
-Choose a vertical, chest-up photo around 1600 × 2000 pixels or larger, with soft
-natural light, a plain light background, visible shoulders, and space around
-the hair. Keep the original for crop and background adjustments.
+Preview visual changes locally and publish only after explicit user approval.
+The current local study pairs the introduction on the left with the supplied
+portrait on the right, stacking text before the portrait on mobile. Only the
+header keeps the Say hello button. The original image is stored at
+`assets/images/zachariah-cox.jpg` and served without a background effect.
 
 ## Featured writing and the full notes collection
 

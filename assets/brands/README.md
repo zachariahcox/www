@@ -13,3 +13,5 @@ Sources:
 
 The original assets are served locally without recoloring or an icon service.
 The build copies just the four image assets, not this provenance file.
+
+NVIDIA icon: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/nvidia.svg

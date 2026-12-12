@@ -71,12 +71,23 @@ export async function build() {
   for (const file of ["styles.css", "favicon.svg", "CNAME", ".nojekyll"])
     await copyFile(path.join(root, file), path.join(output, file));
   await mkdir(path.join(output, "assets/brands"), { recursive: true });
-  for (const brand of ["github.svg", "microsoft.png", "sas.png", "slsa.svg"]) {
+  for (const brand of [
+    "github.svg",
+    "microsoft.png",
+    "sas.png",
+    "slsa.svg",
+    "nvidia.svg",
+  ]) {
     await copyFile(
       path.join(root, "assets/brands", brand),
       path.join(output, "assets/brands", brand),
     );
   }
+  await mkdir(path.join(output, "assets/images"), { recursive: true });
+  await copyFile(
+    path.join(root, "assets/images/zachariah-cox.jpg"),
+    path.join(output, "assets/images/zachariah-cox.jpg"),
+  );
   console.log("Built static site in _site/");
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href)
