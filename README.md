@@ -104,13 +104,12 @@ The evergreen rows under `.notes-grid` link to Markdown in
 Edit that repository to update the documents. Edit `index.html` only to change
 the featured selection, display titles, or summaries.
 
-## Portrait direction
+## Portrait
 
+The supplied portrait is in `assets/images/zachariah-cox.jpg` and is copied into
+the published site. CSS blends its edges into a warm neutral background. The
+NVIDIA role badge overlays the lower part of the portrait on all screen sizes.
 The homepage composition is inspired by https://luzia.framer.website/.
-The central name treatment remains until a personal portrait is supplied. The current NVIDIA role appears as an overlay badge inside `.hero-portrait`.
-Choose a vertical, chest-up photo around 1600 × 2000 pixels or larger, with soft
-natural light, a plain light background, visible shoulders, and space around
-the hair. Keep the original for crop and background adjustments.
 
 ## Featured writing and the full notes collection
 
