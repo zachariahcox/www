@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "username": "zachariahcox",
+  "updatedAt": "2026-12-12T16:12:30.842Z",
+  "projects": [
+    {
+      "repository": "slsa-framework/slsa",
+      "pullRequest": {
+        "title": "impl: Retire Zachariah Cox from maintainers",
+        "url": "https://github.com/slsa-framework/slsa/pull/1514",
+        "number": 1514,
+        "mergedAt": "2025-11-18T15:31:20Z"
+      },
+      "description": "Supply-chain Levels for Software Artifacts"
+    },
+    {
+      "repository": "github/KustoSchemaTools",
+      "pullRequest": {
+        "title": "feature: add support for `preformatted` option in yaml function and materialized view representations",
+        "url": "https://github.com/github/KustoSchemaTools/pull/99",
+        "number": 99,
+        "mergedAt": "2025-06-18T10:55:46Z"
+      },
+      "description": "This repository contains C# code to synchronize database schemas from Azure Data Explorer (Kusto) to yaml files and back."
+    },
+    {
+      "repository": "zachariahcox/createdat",
+      "pullRequest": {
+        "title": "Update README.md",
+        "url": "https://github.com/zachariahcox/createdat/pull/1",
+        "number": 1,
+        "mergedAt": "2025-04-25T00:53:35Z"
+      },
+      "description": "golang cli to add the created_at column to github projects"
+    },
+    {
+      "repository": "zachariahcox/portfolio",
+      "pullRequest": {
+        "title": "factor out score weights",
+        "url": "https://github.com/zachariahcox/portfolio/pull/1",
+        "number": 1,
+        "mergedAt": "2021-01-04T01:39:02Z"
+      },
+      "description": ""
+    }
+  ]
+}

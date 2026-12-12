@@ -1,0 +1,6 @@
+{
+  "username": "zachariahcox",
+  "limit": 4,
+  "excludeRepositories": ["zachariahcox/www"],
+  "excludeOwners": ["repos-incorporated"]
+}
