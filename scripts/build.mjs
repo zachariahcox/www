@@ -36,16 +36,12 @@ export function renderPage(template, snapshot, config) {
         day: "numeric",
         year: "numeric",
       }).format(new Date(mergedAt));
-      return `<article class="note-card contribution-card ${index % 2 ? "keyboard-project" : "security-project"}">
-      <div class="contribution-repo"><span class="note-category">${repository.split("/")[0]}</span><h3><a href="https://github.com/${repository}">${repository.split("/")[1]}</a></h3>${description}</div>
-      <a class="contribution-pr" href="${escapeHtml(url)}"><span class="merge-label"><span aria-hidden="true">↳</span> Merged pull request #${number}</span><h4>${escapeHtml(title)}</h4><span class="contribution-date"><time datetime="${escapeHtml(mergedAt)}">${date}</time><span aria-hidden="true">↗</span></span></a>
-      <a class="contribution-repo-url" href="https://github.com/${repository}">github.com/${repository} <span aria-hidden="true">↗</span></a>
-    </article>`;
+      return `<li><article class="note-card contribution-card ${index % 2 ? "keyboard-project" : "security-project"}"><span class="compact-icon compact-branch" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M6 7v10m12-10a8 8 0 0 1-8 8H6"/></svg></span><div class="compact-body"><h3><a class="contribution-repo-url" href="https://github.com/${repository}">${repository}</a></h3>${description}<a class="contribution-pr" href="${escapeHtml(url)}">Merged #${number} · ${escapeHtml(title)} <span aria-hidden="true">↗</span></a></div><time class="contribution-when" datetime="${escapeHtml(mergedAt)}">${date}</time></article></li>`;
     })
     .join("\n");
   return (
     template.slice(0, template.indexOf(start) + start.length) +
-    `\n<div class="projects-grid">${cards}</div>\n` +
+    `\n<ul class="projects-grid compact-list contribution-list">${cards}</ul>\n` +
     template.slice(template.indexOf(end))
   );
 }

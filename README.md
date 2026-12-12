@@ -26,13 +26,13 @@ Credentials are never included in the generated site or browser JavaScript.
 
 ## Edit
 
-- `index.html`: content, navigation, and original project fallback cards
+- `index.html`: content, navigation, and original project fallback rows
 - `styles.css`: responsive layout, colors, and reduced-motion support
-- `contributions.config.json`: GitHub username, maximum cards, excluded repos and owners
+- `contributions.config.json`: GitHub username, maximum rows, excluded repos and owners
 - `data/contributions.json`: last successfully fetched public contributions
 - `scripts/`: refresh and static build; `tests/`: Node’s built-in test runner
 
-Everything is on one page, including the introduction, career background, notes, contributions, and featured writing. The site works without browser JavaScript; contribution cards are generated at build time.
+Everything is on one page, including the introduction, career background, notes, contributions, and featured writing. The site works without browser JavaScript; contribution rows are generated at build time.
 
 ## Publish and activate the daily refresh
 
@@ -67,7 +67,7 @@ not an active schedule until they have been published to GitHub.
 The refresh searches public, merged PRs authored by `zachariahcox`, paginates
 results, sorts by **merge time**, groups by target repository, and selects the
 newest four projects. It excludes `zachariahcox/www`, all repositories owned by `repos-incorporated`, and rechecks repository
-visibility. Fewer than four matching projects results in fewer cards. Public
+visibility. Fewer than four matching projects results in fewer rows. Public
 PRs into owned repositories count; reviews, direct commits, GitLab MRs, and
 co-authored articles do not. Repository descriptions provide the short snippets.
 The PR title and merge date link directly to the contribution; the repository
@@ -78,12 +78,12 @@ snapshot untouched. Unchanged results do not create commits. GitHub search caps
 at 1,000 results; if that limit is exceeded, keep the saved data rather than
 publish an incorrectly ordered subset. With the current contribution history,
 the search fits in one page. The generator escapes API text and validates PR
-URLs. Missing or invalid snapshot data leaves the original two project cards
+URLs. Missing or invalid snapshot data leaves the original two project rows
 in the HTML. There are no browser API calls, runtime dependencies, or spinners.
 
 The SLSA [Source Track Sprint Recap](https://slsa.dev/blog/2025/04/slsa-source-sprint),
-co-authored with Andrew McNamara and Tom Hennen, appears in a separate Featured Writing card.
-The fallback project cards also include the
+co-authored with Andrew McNamara and Tom Hennen, appears in a separate Featured Writing row.
+The fallback project rows also include the
 [ZSA keyboard utility](https://github.com/zachariahcox/zsa-voyager-default-layer).
 
 Run the meaningful selection, rendering, pagination, and fallback checks with:
@@ -94,7 +94,7 @@ node --test
 
 ## Featured reading
 
-The evergreen cards under `.notes-grid` link to Markdown in
+The evergreen rows under `.notes-grid` link to Markdown in
 `zachariahcox/zachariahcox`, which stays the source of truth:
 
 - My expectations as a manager → `docs/humans/expectations.md`
@@ -114,9 +114,9 @@ the hair. Keep the original for crop and background adjustments.
 
 ## Featured writing and the full notes collection
 
-Featured Writing is a separate `.writing-section` with the same card treatment
+Featured Writing is a separate `.writing-section` with the same row treatment
 as Open Source. The SLSA recap links to the original article and includes its
-publication date and co-author credit. The second card links to the LinkedIn
+publication date and co-author credit. The second row links to the LinkedIn
 profile and is labeled “More on LinkedIn”; it does not claim to be a specific
 article or an automatically imported LinkedIn feed.
 
