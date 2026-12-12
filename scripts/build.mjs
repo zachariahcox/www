@@ -77,11 +77,6 @@ export async function build() {
       path.join(output, "assets/brands", brand),
     );
   }
-  await mkdir(path.join(output, "assets/images"), { recursive: true });
-  await copyFile(
-    path.join(root, "assets/images/zachariah-cox.jpg"),
-    path.join(output, "assets/images/zachariah-cox.jpg"),
-  );
   console.log("Built static site in _site/");
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href)
